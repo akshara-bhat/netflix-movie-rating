@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Ratings",
+  "version": "1.0",
+  "description": "Shows TMDB ratings on Netflix",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.netflix.com/*", "http://127.0.0.1:5000/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.netflix.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
